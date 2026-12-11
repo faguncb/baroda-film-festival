@@ -1030,6 +1030,10 @@ textarea { resize: vertical; }
   padding: 3.25rem 0 2.75rem;
 }
 
+.sponsors-grid {
+  padding: 1.5rem 0 0.5rem;
+}
+
 .food-partner,
 .radio-partner,
 .venue-partner {

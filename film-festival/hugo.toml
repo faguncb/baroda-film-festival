@@ -53,9 +53,15 @@ unsafe = true
   weight = 20
 
 [[menus.main]]
+  name = 'Sponsors'
+  pageRef = '/sponsors'
+  weight = 30
+
+[[menus.main]]
   name = 'Venue'
   pageRef = '/venue'
   weight = 40
+
 
 [[menus.main]]
   name = 'About'
