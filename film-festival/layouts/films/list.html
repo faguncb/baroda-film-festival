@@ -1,6 +1,27 @@
 {{ define "main" }}
   <div class="wrap sheet">
     {{ partial "page-head.html" . }}
-    {{ partial "coming-soon.html" . }}
+    {{ $titles := slice
+      "The Sweet Return"
+      "Bandhani no dariyo (બાંધણી નો દરિયો)"
+      "Canopus"
+      "Labuk Jabuk (લબૂક ઝબૂક)"
+      "The Salt Within"
+      "Bus Stop"
+      "Aafreen Manzil"
+      "Pretend Play"
+      "Aramaneyagenaithe Sogasu(A Feverish Dream)"
+      "La'Arte - The Art"
+      "Is This The End?"
+      "So:n Gar"
+    }}
+    <ol class="film-announcement">
+      {{ range $index, $title := $titles }}
+        <li>
+          <span class="film-announcement-index">{{ printf "%02d" (add $index 1) }}</span>
+          <span class="film-announcement-title">{{ $title }}</span>
+        </li>
+      {{ end }}
+    </ol>
   </div>
 {{ end }}

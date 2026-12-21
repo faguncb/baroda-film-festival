@@ -8,8 +8,8 @@
   --gold: #8d5a16;
   --gold-2: #7a4a10;
   --ink: #141414;
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --serif: "Fraunces", "Noto Sans Gujarati", Georgia, "Times New Roman", serif;
+  --sans: "Outfit", "Noto Sans Gujarati", "Avenir Next", "Segoe UI", sans-serif;
   --wrap: 1120px;
   --header: 4.5rem;
   color-scheme: light;
@@ -830,6 +830,43 @@ main,
   font-size: clamp(1.6rem, 3vw, 2.2rem);
   font-style: italic;
   line-height: 1;
+}
+
+.film-announcement {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: 44rem;
+}
+
+.film-announcement li {
+  display: grid;
+  grid-template-columns: 3.2rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+  padding: 1.05rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.film-announcement li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.film-announcement-index {
+  color: var(--gold);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.film-announcement-title {
+  font-family: var(--serif);
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  font-weight: 520;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
 }
 .sheet-head h1 { margin-bottom: 0.8rem; }
 
