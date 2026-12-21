@@ -15,13 +15,12 @@
       "Is This The End?"
       "So:n Gar"
     }}
-    <ol class="film-announcement">
-      {{ range $index, $title := $titles }}
+    <ul class="film-announcement">
+      {{ range $titles }}
         <li>
-          <span class="film-announcement-index">{{ printf "%02d" (add $index 1) }}</span>
-          <span class="film-announcement-title">{{ $title }}</span>
+          <span class="film-announcement-title">{{ . }}</span>
         </li>
       {{ end }}
-    </ol>
+    </ul>
   </div>
 {{ end }}
