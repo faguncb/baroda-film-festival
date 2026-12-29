@@ -8,8 +8,8 @@
   --gold: #8d5a16;
   --gold-2: #7a4a10;
   --ink: #141414;
-  --serif: "Fraunces", "Noto Sans Gujarati", Georgia, "Times New Roman", serif;
-  --sans: "Outfit", "Noto Sans Gujarati", "Avenir Next", "Segoe UI", sans-serif;
+  --serif: "Fraunces", "Noto Sans Gujarati", "Noto Sans Devanagari", Georgia, "Times New Roman", serif;
+  --sans: "Outfit", "Noto Sans Gujarati", "Noto Sans Devanagari", "Avenir Next", "Segoe UI", sans-serif;
   --wrap: 1120px;
   --header: 4.5rem;
   color-scheme: light;
